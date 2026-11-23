@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "hedera-payments": {
+      "type": "http",
+      "url": "https://testnet.agent-accounts.hedera.com/mcp"
+    },
+    "agent-credential": {
+      "command": "node",
+      "args": [
+        "./servers/agent-credential-mcp.mjs"
+      ],
+      "cwd": ".",
+      "env": {
+        "AGENT_CREDENTIAL_HOME": "~/.hedera-agent-accounts/codex",
+        "X402_FINALIZE_URL": "https://testnet.agent-accounts.hedera.com/api/x402/finalize"
+      }
+    }
+  }
+}
